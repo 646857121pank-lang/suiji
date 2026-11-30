@@ -1,0 +1,19 @@
+name: 功能建议（Feature Request）
+description: 分享你希望随记极简桌面待办支持的新功能或交互优化
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景
+      description: 你在什么日常/办公场景下遇到了痛点？
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案
+      description: 你希望随记如何以尽量极简、不打扰的方式解决这个问题？
+    validations:
+      required: true
