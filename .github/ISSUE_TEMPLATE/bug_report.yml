@@ -1,0 +1,36 @@
+name: 问题反馈（Bug Report）
+description: 反馈在使用随记极简桌面待办过程中遇到的异常或体验问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！提交前可先查阅 [官方帮助中心](https://suiji.kaituolab.cn/help/)。请勿在公开 Issue 中粘贴个人邮箱、订单号或私密待办内容。
+  - type: input
+    id: version
+    attributes:
+      label: 随记版本号
+      description: 例如 v14.16.25（可在设置页底部查看）
+      placeholder: v14.16.25
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: 操作系统
+      options:
+        - Windows 11 (64-bit)
+        - Windows 10 (64-bit)
+        - macOS
+        - Android
+        - iOS
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤
+      description: 请尽量简洁说明操作步骤、实际表现与预期表现
+    validations:
+      required: true
